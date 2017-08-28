@@ -21,5 +21,6 @@
 6. Do not add the merge commits to the PR.
 7. Usually use a single commit for a single issue, unless the issues are related or contain a significant code change.
 8. There are certain kind of files you do not add to source control. If you already don't know about them, please do a quick search and find them and remove them from your commit. 
-9. Do not commit whitespace changes. A lot of text editors add auto formatting to code. A useful guide may be found [https://stackoverflow.com/questions/3515597/add-only-non-whitespace-changes](here).
+9. Do not commit whitespace changes. A lot of text editors add auto formatting to code. A useful guide may be found [here](https://stackoverflow.com/questions/3515597/add-only-non-whitespace-changes).
+
 [Here's a guide to writing good commit messages.](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
