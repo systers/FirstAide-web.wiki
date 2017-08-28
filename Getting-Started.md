@@ -14,7 +14,7 @@ Note: For Windows use '[Linux on Windows](https://msdn.microsoft.com/en-us/comma
 
 1. Install Xampp - for PHP, Apache, MySQL and PHPMyAdmin. Download Xampp from [here](https://www.apachefriends.org/download.html)
 2. Install composer from [here](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx) 
-
+3.
 
 
 
