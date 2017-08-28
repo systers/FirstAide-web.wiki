@@ -9,6 +9,10 @@
 
 For other packages and dependencies refer composer.json and package.json.
 
+## Setup Environment Guidelines
+1. Install Xampp - for PHP, Apache, MySQL and PHPMyAdmin. Download Xampp from [here](https://www.apachefriends.org/download.html)
+2. 
+
 
 
 
