@@ -1,3 +1,15 @@
+## How do I start contributing?
+- Onboarding
+  1. Introduce yourself to the community on Slack!
+  2. Pick up an easy issue that you think you can work on. Familiarize yourself with the context. Read up on the existing codebase that is relevant to the issue.
+- While writing the code
+  1. Follow proper styling guidelines for your code. Ensure that your code is style consistent. A useful guide may be found here
+  2. If you wish to use a static code analyzer, you may use (add link to code analyzers in language of project such as rubocop, jslint, coala)
+  3. Use comments wherever necessary. Comments explain the how and why of code (not what does the code do, variable names and functions should be self-explanatory in that terms) and are useful for maintainers. Make sure your comments are not too numerous or verbose.
+  4. Do not add author comments.
+  5. Use strings.xml for the hard coded strings.
+  6. Use dimensions.xml for all the hard coded dimensions.
+
 ## Issue Reporting Best Practices
 
 1. Go through the Issue List and see whether the issue you found or any related issue is already reported.
