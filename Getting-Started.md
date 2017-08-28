@@ -31,16 +31,16 @@ git clone https://github.com/systers/FirstAide-web
 ```
 composer update
 ```
-5. Installing node packages
+6. Installing node packages
 ```
 sudo npm install -g gulp-cli
 npm install
 ```
-6. Updating permissions for cache directory
+7. Updating permissions for cache directory
 ```
 sudo chmod -R 777 cache/
 ```
-7. Minification of CSS
+8. Minification of CSS
 ```
 gulp
 ```
