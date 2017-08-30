@@ -5,7 +5,7 @@ For this project, we have included the following testing strategies:
 - PHP Unit Testing (server-side)
 
 ### Jasmine-Karma: JavaScript Testing 
-Jasmine is a behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests.
+Jasmine is a behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks.
 
 For testing your code against the JavaScript tests run the following command:
 ```
@@ -16,7 +16,7 @@ For testing your code against the JavaScript tests run the following command:
 - [Karma: How it works](https://karma-runner.github.io/1.0/intro/how-it-works.html)
 
 ### PHPUnit: PHP Unit Testing
-PHPUnit is a programmer-oriented testing framework for PHP. It is an instance of the xUnit architecture for unit testing frameworks. For mocking the object we are using Mockery, which is a simple yet flexible PHP mock object framework for use in unit testing with PHPUnit.
+PHPUnit is a programmer-oriented testing framework for PHP. For mocking the object we are using Mockery, which is a simple yet flexible PHP mock object framework for use in unit testing with PHPUnit.
 
 For testing your code against the PHP tests run the following command: 
 ```
