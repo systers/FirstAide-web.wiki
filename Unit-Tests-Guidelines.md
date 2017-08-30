@@ -7,6 +7,7 @@ For this project, we have included the following testing strategies:
 
 ### Jasmine-Karma: JavaScript Testing 
 Jasmine is a behavior-driven development framework for testing JavaScript code. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests.
+
 For testing your code against the JavaScript tests run the following command:
 ```
 ./node_modules/karma/bin/karma start jasmine.config.js --single-run
