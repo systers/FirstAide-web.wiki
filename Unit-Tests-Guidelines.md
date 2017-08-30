@@ -6,7 +6,13 @@ For this project, we have included the following testing strategies:
 - PHP Unit Testing (server-side)
 
 ### Jasmine-Karma: JavaScript Testing 
-- For testing your code against the JavaScript tests run the following command:
+For testing your code against the JavaScript tests run the following command:
 ```
 ./node_modules/karma/bin/karma start jasmine.config.js --single-run
 ```
+### PHPUnit: PHP Unit Testing
+For testing your code against the PHP tests run the following command: 
+```
+./vendor/bin/phpunit tests/phpUnitTests/
+```
+
