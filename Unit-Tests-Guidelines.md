@@ -4,3 +4,9 @@ Since we assume that our work may have mistakes, hence we all need to check our 
 For this project, we have included the following testing strategies:
 - JavaScript Unit Testing (client-side)
 - PHP Unit Testing (server-side)
+
+### Jasmine-Karma: JavaScript Testing 
+- For testing your code against the JavaScript tests run the following command:
+```
+./node_modules/karma/bin/karma start jasmine.config.js --single-run
+```
