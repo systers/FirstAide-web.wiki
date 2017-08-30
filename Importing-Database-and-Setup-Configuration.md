@@ -10,3 +10,7 @@
 
 
 ### Setting up Twilio 
+1. Sign up for free trial account on [Twilio](http://twilio.com)
+2. Then follow getting started section [here](https://support.twilio.com/hc/en-us/articles/223136107-How-does-Twilio-s-Free-Trial-work-)
+3. Add your phone number (SMS service must be available) [here](https://www.twilio.com/console/phone-numbers/incoming)
+4. Add your account_sid, auth_token and Twilio phone number (the number you got from step 2) to ```includes/settings.php``` from twilio dashboard
