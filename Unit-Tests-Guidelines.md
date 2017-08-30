@@ -12,13 +12,17 @@ For testing your code against the JavaScript tests run the following command:
 ```
 ./node_modules/karma/bin/karma start jasmine.config.js --single-run
 ```
-#### Reference Links to Installation and Tutorials:
+#### Reference Links to Installation and Getting Started:
 - [Getting started with Jasmine](https://jasmine.github.io/pages/getting_started.html)
 - [Karma: How it works](https://karma-runner.github.io/1.0/intro/how-it-works.html)
 
 ### PHPUnit: PHP Unit Testing
+PHPUnit is a programmer-oriented testing framework for PHP. It is an instance of the xUnit architecture for unit testing frameworks. For mocking the object we are using Mockery, which is a simple yet flexible PHP mock object framework for use in unit testing with PHPUnit.
+
 For testing your code against the PHP tests run the following command: 
 ```
 ./vendor/bin/phpunit tests/phpUnitTests/
 ```
-
+#### Reference Links to Installation and Getting Started:
+- [Getting Started with PHPUnit](https://phpunit.de/getting-started.html)
+- [Mockery: Getting started with mocking objects](http://docs.mockery.io/en/latest/getting_started/index.html)
