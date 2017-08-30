@@ -11,6 +11,5 @@ The given class diagram illustrates the class modules and their correlation
 
 The below sequence diagram showcased the user validation flow across the application
 
-[https://github.com/systers/FirstAide-web/blob/develop/docs/images/sequenceDiagram.jpg](sequence diagram)
-
+![sequence diagram](https://github.com/systers/FirstAide-web/blob/develop/docs/images/sequenceDiagram.jpg)
 
