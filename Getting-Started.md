@@ -47,7 +47,7 @@ sudo chmod -R 777 cache/
 gulp
 ```
 9. Open Xampp and start Apache and Mysql server
-10. Import database and add configuration using guidelines given here.
+10. Import database and add configuration using guidelines given [here](https://github.com/systers/FirstAide-web/wiki/Importing-Database-and-Setup-Configuration)
 11. Visit [http://localhost/FirstAide-web/](http://localhost/FirstAide-web/) and start using the application.
 
 
