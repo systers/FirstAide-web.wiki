@@ -25,7 +25,9 @@ chmod -R 777 cache/
 3. Install nodejs and npm - [Linux](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions) | [OS X](https://nodejs.org/en/download/package-manager/#macos)
 4. Clone the repository to the htdocs directory of Xampp
 ```
+cd /path/to/htdocs
 git clone https://github.com/systers/FirstAide-web
+cd FirstAide-web
 ```
 5. Installing composer dependencies
 ```
@@ -44,6 +46,8 @@ sudo chmod -R 777 cache/
 ```
 gulp
 ```
+9. Open Xampp and start Apache and Mysql server
+10. Visit localhost/phpMyAdmin in the browser
 
 
 
